@@ -33,7 +33,8 @@
 |---|---|
 | 🧪 [**dio-qa-testes-manuais-funcionais**](https://github.com/DevNayaraVieiraa/dio-qa-testes-manuais-funcionais) | Histórias de usuário, BDD/Gherkin, casos de teste e report de bug |
 | ☕ [**beer_api_digital_innovation_one**](https://github.com/DevNayaraVieiraa/beer_api_digital_innovation_one) | API Spring Boot com testes unitários JUnit 5 + Mockito (26 testes) |
-| 🤖 [**sofia-testes-automatizados**](https://github.com/DevNayaraVieiraa/sofia-testes-automatizados) | Testes automatizados em JavaScript |
+| 🤖 [**Robot-nova-versao**](https://github.com/DevNayaraVieiraa/Robot-nova-versao) | Automação de testes com Robot Framework |
+| 💻 [**sofia-testes-automatizados**](https://github.com/DevNayaraVieiraa/sofia-testes-automatizados) | Testes automatizados em JavaScript |
 
 ---
 
