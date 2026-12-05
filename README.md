@@ -21,7 +21,7 @@
 - 🏆 Bootcamp **PcD Tech Bradesco – Java & QA Developer** (DIO)
 - 🔄 Times ágeis (Scrum) e trabalho 100% remoto
 - 🤖 Uso IA no dia a dia para acelerar testes
-- 🌱 Aprendendo agora: **Java + JUnit + Mockito**
+- 🌱 Aprendendo agora: **Testes de API e CI/CD com GitHub Actions**
 
 <br clear="right"/>
 
