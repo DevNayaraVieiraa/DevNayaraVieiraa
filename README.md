@@ -10,9 +10,9 @@
 
 ---
 
-<img align="right" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="230" alt="gatinho digitando"/>
-
 ## 💜 Sobre mim
+
+<img align="right" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="200" alt="gatinho digitando"/>
 
 - 🧪 **QA** com quase 2 anos de experiência em testes manuais e automatizados (**Robot Framework**)
 - 📋 Planos e casos de teste, testes funcionais e de regressão, gestão de bugs
