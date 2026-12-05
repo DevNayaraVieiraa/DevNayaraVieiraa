@@ -1,27 +1,35 @@
-<div align="center"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=48&duration=4000&pause=800&color=B44CFF&center=true&vCenter=true&width=600&height=90&lines=Nayara+Vieira" alt="Nayara Vieira"/></div>
-
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF4FD8&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+eu+sou+a+Nayara!+%F0%9F%92%9C;Analista+de+Qualidade+de+Software+%F0%9F%A7%AA;Testes+manuais+e+automatizados+%F0%9F%A4%96;Aprendendo+Java+para+automa%C3%A7%C3%A3o+%E2%98%95" alt="Typing SVG" />
-
-<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="220" alt="gatinho programando"/>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=52&duration=3500&pause=1500&color=B44CFF&center=true&vCenter=true&width=700&height=100&lines=Nayara+Vieira+%F0%9F%92%9C" alt="Nayara Vieira"/>
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF4FD8&center=true&vCenter=true&width=700&lines=Analista+de+Qualidade+de+Software+%F0%9F%A7%AA;Testes+manuais+e+automatizados+%F0%9F%A4%96;Aprendendo+Java+para+automa%C3%A7%C3%A3o+%E2%98%95" alt="Typing SVG"/>
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/nayaravieira-pcd/"><img src="https://img.shields.io/badge/LinkedIn-7F00FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://dev-nayara-vieira.netlify.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-FF4FD8?style=for-the-badge&logo=netlify&logoColor=white"/></a>
+  <img src="https://komarev.com/ghpvc/?username=DevNayaraVieiraa&color=b44cff&style=for-the-badge&label=VISITAS"/>
 </div>
+
+---
+
+<img align="right" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="230" alt="gatinho digitando"/>
 
 ## 💜 Sobre mim
 
 - 🧪 **QA** com quase 2 anos de experiência em testes manuais e automatizados (**Robot Framework**)
-- 📋 Planos e casos de teste, testes funcionais e de regressão, gestão de bugs e apoio a auditorias
+- 📋 Planos e casos de teste, testes funcionais e de regressão, gestão de bugs
 - 🎓 Bacharel em **Ciência da Computação**
-- 🏆 Concluí o bootcamp **PcD Tech Bradesco – Java & QA Developer** (DIO)
-- 🔄 Experiência em times ágeis (Scrum) e trabalho 100% remoto
-- 🤖 Uso IA no dia a dia para criar fluxos e acelerar testes
+- 🏆 Bootcamp **PcD Tech Bradesco – Java & QA Developer** (DIO)
+- 🔄 Times ágeis (Scrum) e trabalho 100% remoto
+- 🤖 Uso IA no dia a dia para acelerar testes
 - 🌱 Aprendendo agora: **Java + JUnit + Mockito**
+
+<br clear="right"/>
+
+---
 
 ## 🛠️ Tecnologias
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,php,react,nestjs,mysql,git,docker,github,vscode,idea&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=java,js,php,react,nestjs,mysql,git,docker,github,vscode,idea&theme=dark&perline=11" />
   <br/><br/>
   <img src="https://img.shields.io/badge/Robot%20Framework-7F00FF?style=for-the-badge&logo=robotframework&logoColor=white"/>
   <img src="https://img.shields.io/badge/JUnit5-B44CFF?style=for-the-badge&logo=junit5&logoColor=white"/>
@@ -30,17 +38,17 @@
   <img src="https://img.shields.io/badge/Jira-FF7AE6?style=for-the-badge&logo=jira&logoColor=white"/>
 </div>
 
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=DevNayaraVieiraa&hide_border=true&background=1A1025&ring=B44CFF&fire=FF4FD8&currStreakNum=FFFFFF&sideNums=FF4FD8&currStreakLabel=FF4FD8&sideLabels=F3E8FF&dates=C9A8FF&stroke=7F00FF"/>
+  <img height="180" src="https://streak-stats.demolab.com?user=DevNayaraVieiraa&hide_border=true&background=1A1025&ring=B44CFF&fire=FF4FD8&currStreakNum=FFFFFF&sideNums=FF4FD8&currStreakLabel=FF4FD8&sideLabels=F3E8FF&dates=C9A8FF&stroke=7F00FF"/>
 </div>
 
-## 🔗 Conecte-se comigo
-
 <div align="center">
-  <a href="https://www.linkedin.com/in/nayaravieira-pcd/"><img src="https://img.shields.io/badge/LinkedIn-7F00FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://dev-nayara-vieira.netlify.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-FF4FD8?style=for-the-badge&logo=netlify&logoColor=white"/></a>
-  <br/><br/>
-  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="140" alt="gatinho digitando"/>
+  <br/>
+  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="120" alt="gatinho"/>
+  <br/>
+  <sub>Feito com 💜 por Nayara</sub>
 </div>
