@@ -64,5 +64,5 @@
   <br/>
   <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="120" alt="gatinho"/>
   <br/>
-  <sub>Feito com 💜 por Nayara</sub>
+  <sub>Feito com 💜 por Nayara • Aberta a oportunidades em QA</sub>
 </div>
