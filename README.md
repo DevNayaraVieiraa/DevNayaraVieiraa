@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF4FD8&center=true&vCenter=true&width=700&lines=Analista+de+Qualidade+de+Software+%F0%9F%A7%AA;Testes+manuais+e+automatizados+%F0%9F%A4%96;Aprendendo+Java+para+automa%C3%A7%C3%A3o+%E2%98%95" alt="Typing SVG"/>
   <br/><br/>
   <a href="https://www.linkedin.com/in/nayaravieira-pcd/"><img src="https://img.shields.io/badge/LinkedIn-7F00FF?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://dev-nayara-vieira.netlify.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-FF4FD8?style=for-the-badge&logo=netlify&logoColor=white"/></a>
+  <a href="https://nayara-vieira-qa.netlify.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-FF4FD8?style=for-the-badge&logo=netlify&logoColor=white"/></a>
   <img src="https://komarev.com/ghpvc/?username=DevNayaraVieiraa&color=b44cff&style=for-the-badge&label=VISITAS"/>
 </div>
 
