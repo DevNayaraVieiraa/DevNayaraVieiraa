@@ -32,6 +32,7 @@
 | Projeto | O que tem |
 |---|---|
 | 🤖 [**robot-saucedemo**](https://github.com/DevNayaraVieiraa/robot-saucedemo) | Robot Framework web + API, CI no GitHub Actions e [relatório online](https://devnayaravieiraa.github.io/robot-saucedemo/) |
+| 🎭 [**playwright-qa**](https://github.com/DevNayaraVieiraa/playwright-qa) | Playwright + TypeScript: E2E cross-browser e API, Page Objects, CI e [relatório online](https://devnayaravieiraa.github.io/playwright-qa/) |
 | 🧪 [**dio-qa-testes-manuais-funcionais**](https://github.com/DevNayaraVieiraa/dio-qa-testes-manuais-funcionais) | Histórias de usuário, BDD/Gherkin, casos de teste e report de bug |
 | ☕ [**beer_api_digital_innovation_one**](https://github.com/DevNayaraVieiraa/beer_api_digital_innovation_one) | API Spring Boot com testes unitários JUnit 5 + Mockito (26 testes) |
 | 🤖 [**Robot-nova-versao**](https://github.com/DevNayaraVieiraa/Robot-nova-versao) | Automação de testes com Robot Framework |
